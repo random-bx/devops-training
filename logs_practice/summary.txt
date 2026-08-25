@@ -1,0 +1,4 @@
+Sales Summary
+January Revenue: 655000
+February Revenue: 792000
+Best Selling Product: Mouse

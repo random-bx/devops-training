@@ -1,0 +1,24 @@
+Alice 25 HR
+Bob 30 IT
+Sara 28 Finance
+sneha 24 IT
+John 35 Sales
+Jason 29 IT
+James 31 Finance
+Anita 26 HR
+Emma 22 Sales
+Olivia 27 IT
+Rina 30 HR
+Arjun 25 Sales
+Mohan 40 Admin
+London
+New York
+192.168.1.10
+10.0.0.25
+The server is running
+This line ends with n
+Apple
+Banana
+John
+Jason
+sara 23 HR

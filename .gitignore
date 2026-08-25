@@ -1,0 +1,26 @@
+# Terraform
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+
+# SSH private keys
+*.pem
+
+# Environment / secrets
+.env
+.env.*
+vars.env
+
+# Logs
+*.log
+
+# Temporary files
+temp/
+tmp/
+
+# Archives
+*.tar.gz
+
+# OS files
+.DS_Store
+Thumbs.db

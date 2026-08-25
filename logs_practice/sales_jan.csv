@@ -1,0 +1,5 @@
+ID,Name,Region,Quantity,Revenue,Status,Salary
+101,Rahul,East,10,500000,Active,55000
+102,Amit,West,25,12500,Inactive,35000
+103,Priya,North,15,22500,Active,45000
+104,Ankit,South,8,120000,Active,38000
